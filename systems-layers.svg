@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img">
+<title>Three stacked layers: problem, method, product</title>
+<rect width="600" height="300" fill="#ffffff"/>
+<rect x="40" y="30" width="520" height="70" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="300" y="72" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#111111">Layer 3: Product (vibe coding)</text>
+<rect x="40" y="115" width="520" height="70" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="300" y="157" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#111111">Layer 2: Method (prompt engineering)</text>
+<rect x="40" y="200" width="520" height="70" fill="#fef9c3" stroke="#713f12" stroke-width="2"/>
+<text x="300" y="242" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#111111">Layer 1: Problem (a real need)</text>
+</svg>
