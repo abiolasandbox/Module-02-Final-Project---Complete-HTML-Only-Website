@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Application form for a mentorship session in prompt engineering and vibe coding.">
+<meta name="author" content="Portfolio Owner">
+<title>Mentorship Application | AI Systems Architect Portfolio</title>
+</head>
+<body>
+<p><a href="#main">Skip to main content</a></p>
+<header>
+<p><strong>AI Systems Architect Portfolio</strong></p>
+<nav aria-label="Main">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../blog.html">Blog</a></li>
+<li><a href="../contact.html">Contact</a></li>
+<li><a href="../pages/application.html" aria-current="page">Apply</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<h1>Mentorship application</h1>
+<p>Complete the form below. Fields marked <strong>required</strong> must be filled in. This demonstration form opens your email program and sends nothing to a server. Do not enter passwords or confidential details.</p>
+<form action="mailto:hello@example.com" method="post" enctype="text/plain">
+<fieldset>
+<legend>About you</legend>
+<p><label for="full-name">Full name (required)</label><br>
+<input type="text" id="full-name" name="full-name" required minlength="2" maxlength="80" autocomplete="name"></p>
+<p><label for="email">Email address (required)</label><br>
+<input type="email" id="email" name="email" required autocomplete="email"></p>
+<p><label for="phone">Telephone (optional, 7 to 15 digits)</label><br>
+<input type="tel" id="phone" name="phone" pattern="[0-9 +]{7,15}" autocomplete="tel"></p>
+</fieldset>
+<fieldset>
+<legend>Your goals</legend>
+<p><label for="track">Mentorship track (required)</label><br>
+<select id="track" name="track" required>
+<option value="">Choose a track</option>
+<option value="prompt-engineering">Prompt engineering</option>
+<option value="vibe-coding">Vibe coding</option>
+<option value="content-creation">AI content creation</option>
+</select></p>
+<p><label for="goals">What do you want to achieve? (required, 20 to 500 characters)</label><br>
+<textarea id="goals" name="goals" rows="5" cols="40" required minlength="20" maxlength="500"></textarea></p>
+</fieldset>
+<fieldset>
+<legend>Your experience level (required)</legend>
+<p><input type="radio" id="level-beginner" name="level" value="beginner" required>
+<label for="level-beginner">Beginner</label></p>
+<p><input type="radio" id="level-intermediate" name="level" value="intermediate">
+<label for="level-intermediate">Intermediate</label></p>
+<p><input type="radio" id="level-advanced" name="level" value="advanced">
+<label for="level-advanced">Advanced</label></p>
+</fieldset>
+<fieldset>
+<legend>Topics of interest (choose any)</legend>
+<p><input type="checkbox" id="topic-prompts" name="topics" value="prompts">
+<label for="topic-prompts">Prompt design</label></p>
+<p><input type="checkbox" id="topic-tools" name="topics" value="tools">
+<label for="topic-tools">Building small tools</label></p>
+<p><input type="checkbox" id="topic-docs" name="topics" value="documentation">
+<label for="topic-docs">Documentation</label></p>
+</fieldset>
+<fieldset>
+<legend>Consent</legend>
+<p><input type="checkbox" id="consent" name="consent" value="yes" required>
+<label for="consent">I agree to be contacted about this application (required)</label></p>
+</fieldset>
+<p><button type="submit">Submit application</button></p>
+</form>
+<p>Back to the <a href="../services.html">services page</a> or the <a href="../index.html">home page</a>.</p>
+</main>
+<footer>
+<hr>
+<p>Contact: <a href="mailto:hello@example.com">hello@example.com</a></p>
+<p><small>&copy; 2026 Portfolio Owner. Built with HTML only for a web fundamentals assessment.</small></p>
+<p><a href="#main">Back to top</a></p>
+</footer>
+</body>
+</html>
